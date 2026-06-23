@@ -1,0 +1,48 @@
+GLPK 5.0  - SENSITIVITY ANALYSIS REPORT                                                                         Page   1
+
+Problem:    
+Objective:  OBJ = 13133.33333 (MAXimum)
+
+   No. Row name     St      Activity         Slack   Lower bound       Activity      Obj coef  Obj value at Limiting
+                                          Marginal   Upper bound          range         range   break point variable
+------ ------------ -- ------------- ------------- -------------  ------------- ------------- ------------- ------------
+     1 Base         BS   11600.00000    6000.00000          -Inf    11450.00000       -.38889    8622.22222 dem_esponjoso
+                                            .        17600.00000    11600.00000          +Inf          +Inf
+
+     2 dem_elastico BS     533.33333     -33.33333     500.00000         .           -1.75000   12200.00000 dem_esponjoso
+                                            .               +Inf      533.33333          +Inf          +Inf
+
+     3 dem_esponjoso
+                    NL    1000.00000        .         1000.00000         .               -Inf   15466.66667 esponjoso_lb
+                                          -2.33333          +Inf     1025.00000       2.33333   13075.00000 dem_elastico
+
+     4 dem_rigido   NL     400.00000        .          400.00000       25.00000          -Inf   16133.33333 Base
+                                          -8.00000          +Inf      416.66667       8.00000   13000.00000 dem_elastico
+
+     5 pol_A        NU    8000.00000        .               -Inf     7900.00000      -2.33333   12900.00000 dem_elastico
+                                           2.33333    8000.00000    10000.00000          +Inf   17800.00000 Base
+
+     6 pol_B        BS    4266.66667    2533.33333          -Inf     4200.00000      -3.50000   -1800.00000 pol_A
+                                            .         6800.00000     4266.66667          +Inf          +Inf
+
+     7 pol_C        BS    7066.66667    3333.33333          -Inf     7000.00000      -3.50000  -11600.00000 pol_A
+                                            .        10400.00000     7100.00000       1.75000   25500.00000 dem_esponjoso
+
+GLPK 5.0  - SENSITIVITY ANALYSIS REPORT                                                                         Page   2
+
+Problem:    
+Objective:  OBJ = 13133.33333 (MAXimum)
+
+   No. Column name  St      Activity      Obj coef   Lower bound       Activity      Obj coef  Obj value at Limiting
+                                          Marginal   Upper bound          range         range   break point variable
+------ ------------ -- ------------- ------------- -------------  ------------- ------------- ------------- ------------
+     1 elastico_lb  BS     533.33333       7.00000        .           500.00000       5.25000   12200.00000 dem_esponjoso
+                                            .               +Inf      533.33333          +Inf          +Inf
+
+     2 esponjoso_lb BS    1000.00000       7.00000        .          1000.00000          -Inf          -Inf
+                                            .               +Inf     1025.00000       9.33333   15466.66667 dem_esponjoso
+
+     3 rigido_lb    BS     400.00000       6.00000        .           400.00000          -Inf          -Inf
+                                            .               +Inf      416.66667      14.00000   16333.33333 dem_rigido
+
+End of report
